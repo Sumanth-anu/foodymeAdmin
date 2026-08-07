@@ -10,7 +10,7 @@ import "react-toastify/dist/ReactToastify.css";
 import Login from "./components/Login/Login";
 
 const App = () => {
-  const url = "https://foodymebackend-1.onrender.com";
+  const url = "https://foodymebackend-uutq.onrender.com";
   return (
     <div>
       <ToastContainer />
